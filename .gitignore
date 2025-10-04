@@ -1,0 +1,14 @@
+# Ignorer l'environnement virtuel Python
+.venv/
+
+# Ignorer les dossiers de cache Python
+__pycache__/
+.pytest_cache/
+
+# Ignorer les artefacts de build de PyInstaller
+build/
+dist/
+*.spec
+
+# Ignorer les logs
+logs/
